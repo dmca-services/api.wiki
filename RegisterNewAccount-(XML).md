@@ -15,7 +15,7 @@ public string RegisterNewAccount(string FirstName, string LastName, string Email
 * Requires a valid & unique email address.
 * Confirmation email with login instructions & password will be sent to addressee
 * HTTPS is required for this operation
-* Max 100 executions per day (email devops@dmca.com to have limit increased)
+* Max 100 executions per day (email api@dmca.com to have limit increased)
 
 ## HTTP Method: POST
 
