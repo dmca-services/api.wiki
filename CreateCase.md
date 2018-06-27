@@ -16,7 +16,7 @@ string CreateCase(string subject, string description, string status, string Copi
 ## Remarks
 * Requires JSON formatted Request Body
 * Requests should be made with the following request headers - Content-type: application/json; charset=utf-8
-* Requires a valid Token in request header (from /login method)
+* Requires a valid auth Token in request header (from /login method)
 * HTTPS is required for this operation
 * Max 100 executions per day (email devops@dmca.com to have limit increased)
 
