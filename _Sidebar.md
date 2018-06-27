@@ -1,2 +1,2 @@
 Contact API support at 
-DMCA.com devops@dmca.com
+DMCA.com api@dmca.com
