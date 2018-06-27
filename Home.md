@@ -2,7 +2,7 @@
 
 ## The basic API functions
 
-* [Register](https://github.com/dmca-services/api/wiki/Register-(JSON)) - registers a new dmca.com user
+* [Register](https://github.com/dmca-services/api/wiki/Register) - registers a new dmca.com user
 * [Login](https://github.com/dmca-services/api/wiki/Login) - logs in and return an auth token
 * [CreateCase](https://github.com/dmca-services/api/wiki/CreateCase) - creates a dmca takedown case
 * [UpdateCase](https://github.com/dmca-services/api/wiki/UpdateCase) - update a dmca takedown case
