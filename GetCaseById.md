@@ -13,7 +13,7 @@ JSON Case Object : string
 * Requests should be made with the following request headers - Content-type: application/json; charset=utf-8
 * Requires a valid auth Token in request header
 * HTTPS is required for this operation
-* Max 100 executions per day (email devops@dmca.com to have limit increased)
+* Max 100 executions per day (email api@dmca.com to have limit increased)
 
 ## HTTP Method: POST
 
