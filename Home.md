@@ -1,7 +1,7 @@
 # API Reference Index
 
 * RegisterNewAccount 
-* LoginCTL
+* Login
 * CreateCase
 * UpdateCase
 * ListCases
