@@ -1,1 +1,8 @@
-Welcome to the api wiki!
+# API Reference Index
+
+* RegisterNewAccount 
+* LoginCTL
+* CreateCase
+* UpdateCase
+* ListCases
+* GetCaseByID
