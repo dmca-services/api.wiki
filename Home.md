@@ -1,6 +1,6 @@
 # API Reference Index
 
-* RegisterNewAccount 
+* [Register](https://github.com/dmca-services/api/wiki/Register-(JSON))
 * Login
 * CreateCase
 * UpdateCase
