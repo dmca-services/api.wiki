@@ -1,5 +1,7 @@
 # Logs you in and returns a token to be used on API requests
 
+## DO NOT PUT YOUR Username and Password in a URL!!!!!! It Only goes in the request body so it's HTTPS protected!!!
+
 ## Syntax
 public string LoginCTL(string Username, string Password)
 
