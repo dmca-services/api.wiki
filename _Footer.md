@@ -1,1 +1,1 @@
-More info available at dmca.com
+More info available at https://www.dmca.com
