@@ -1,7 +1,7 @@
 # Registers a new dmca.com user and returns JSON string of badge embed codes 
 
 ## Syntax
-public string Register(string FirstName, string LastName, string Email, string CompanyName)
+string Register(string FirstName, string LastName, string Email, string CompanyName)
 
 ## Parameters
 * FirstName type: string
@@ -16,10 +16,10 @@ public string Register(string FirstName, string LastName, string Email, string C
 * Confirmation email with login instructions & password will be sent to addressee
 * HTTPS is required for this operation
 * Max 100 executions per day (email api@dmca.com to have limit increased)
+* Parameter names are case sensitive
 
 ## HTTP Method: POST
 
 ## Example:
-* URL: https://www.dmca.com/rest/Register
-* Request Headers: Content-type: application/json; charset=utf-8
+* URL: https://api.dmca.com/register
 * Request Body: {"FirstName":"John","LastName":"Doe","CompanyName":"ACME","Email":"Joasdasd122312@gmail.com"}
