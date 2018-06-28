@@ -1,7 +1,7 @@
 # Registers a new dmca.com user and returns XML string of badge embed codes 
 
 ## Syntax
-public string RegisterNewAccount(string FirstName, string LastName, string Email, string CompanyName)
+string RegisterNewAccount(string FirstName, string LastName, string Email, string CompanyName)
 
 ## Parameters
 * FirstName type: string
