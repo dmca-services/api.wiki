@@ -11,7 +11,6 @@ string Register(string FirstName, string LastName, string Email, string CompanyN
 
 ## Remarks
 * Requires JSON formatted Request Body
-* Requests should be made with the following request headers - Content-type: application/json; charset=utf-8
 * Requires a valid & unique email address.
 * Confirmation email with login instructions & password will be sent to addressee
 * HTTPS is required for this operation
