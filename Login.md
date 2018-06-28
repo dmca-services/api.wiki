@@ -3,24 +3,23 @@
 ## DO NOT PUT YOUR Username and Password in a URL!!!!!! It Only goes in the request body so it's HTTPS protected!!!
 
 ## Syntax
-public string LoginCTL(string Username, string Password)
+string Login(string email, string Password)
 
 ## Parameters
-* UserName type: string
-* Password type: string
+* email type: string
+* password type: string
 
 ## Remarks
 * Requires JSON formatted Request Body
-* Requests should be made with the following request headers - Content-type: application/json; charset=utf-8
 * Requires a valid email address as your username.
 * HTTPS is required for this operation
 * Max 100 executions per day (email api@dmca.com to have limit increased)
+* Only send email / pw as post body, putting them in the URL will expose them.
 
 
 ## HTTP Method: POST
 
 ## Example:
-* URL: https://www.dmca.com/rest/LoginCTL
-* Request Headers: Content-type: application/json; charset=utf-8
-* Request Body: {"Username":"asdassdasd444@dmca.com","Password":"********"}
+* URL: https://api.dmca.com/login
+* Request Body: {"email":"tester626262@dmca.com","password":"***************"}
 * Failure Result: {"d":" ERROR: error logging in "}
