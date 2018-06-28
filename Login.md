@@ -15,6 +15,7 @@ string Login(string email, string Password)
 * HTTPS is required for this operation
 * Max 100 executions per day (email api@dmca.com to have limit increased)
 * Only send email / pw as post body, putting them in the URL will expose them.
+* Parameter names are case sensitive
 
 
 ## HTTP Method: POST
