@@ -17,17 +17,16 @@ string UpdateCase(string case_id, string subject, string description, string sta
 
 ## Remarks
 * Requires JSON formatted Request Body
-* Requests should be made with the following request headers - Content-type: application/json; charset=utf-8
 * Requires a valid Token in request header (from /login method)
 * HTTPS is required for this operation
 * Max 100 executions per day (email api@dmca.com to have limit increased)
+* Parameter names are case sensitive
 
 ## HTTP Method: POST
 
 ## Example:
-* URL: https://www.dmca.com/rest/UpdateCase
+* URL: https://api.dmca.com/UpdateCase
 * Request Headers: 
-* Content-type: application/json; charset=utf-8
 * Token: tY/OKSp9g002k/xh9TWltgD2ZiFvOwfaYmOJBoVr9gg0APxr0eSkSOfwygg6
 * Request Body: {"case_id":"WltgD2ZiFvOwfaYmWltgD2ZiFvOwfaYm"
 , "subject":"test api case"
