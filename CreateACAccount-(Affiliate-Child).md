@@ -14,7 +14,6 @@ public string CreateACAccount(string Username, string Password, string FirstName
 
 ## Remarks
 * Requires JSON formatted Request Body
-* Requests should be made with the following request headers - Content-type: application/json; charset=utf-8
 * Requires a valid & unique email address.
 * Confirmation email with login instructions & password will be sent to affiliate address for confirmation
 * HTTPS is required for this operation
@@ -23,8 +22,7 @@ public string CreateACAccount(string Username, string Password, string FirstName
 ## HTTP Method: POST
 
 ## Example:
-* URL: https://www.dmca.com/rest/CreateACAccount
-* Request Headers: Content-type: application/json; charset=utf-8
+* URL: https://api.dmca.com/CreateACAccount
 * Request Body: {
 "Username":"youraccount@dmca.com"
 ,"Password":"**************"
