@@ -18,8 +18,7 @@ JSON Case Object : string
 ## HTTP Method: POST
 
 ## Example:
-* URL: https://www.dmca.com/rest/GetCaseById
-* Request Headers: Content-type: application/json; charset=utf-8
+* URL: https://api.dmca.com/GetCaseById
 * Token: tY/OKSp9g002k/xh9TWltgD2ZiFvOwfaYmOJBoVr9gg0APxr0eSkSOf345F5
 * Request Body: {"case_id":"WltgD2ZiFvOwfaYmWltgD2ZiFvOwfaYm"}
 
