@@ -19,13 +19,13 @@ string CreateCase(string subject, string description, string status, string Copi
 * Requires a valid auth Token in request header (from /login method)
 * HTTPS is required for this operation
 * Max 100 executions per day (email api@dmca.com to have limit increased)
+* Parameter names are case sensitive
 
 ## HTTP Method: POST
 
 ## Example:
-* URL: https://www.dmca.com/rest/CreateCase
+* URL: https://api.dmca.com/CreateCase
 * Request Headers: 
-Content-type: application/json; charset=utf-8
-Token: tY/OKSp9g002k/xh9TWltgD2ZiFvOwfaYmOJBoVr9gg0APxr0eSkSOfwygg6
-* Request Body: {"subject":"test api case", "description":"Test api description", "status":"Test api status","copiedFromUrl":"test api from url","infringingUrl":"test api infcringing url",infringingSiteIp":"test infringing site ip api"}
+Token: tY/OKSp9g002k/xh9TWltgD2ZiFvOwfaYmOJBoVr9gg0APxr0eSkS9996
+* Request Body: {"subject":"test api case", "description":"Test api description", "status":"Test api status","copiedFromUrl":"test api from url","infringingUrl":"test api infcringing url","infringingSiteIp":"test infringing site ip api"}
 
