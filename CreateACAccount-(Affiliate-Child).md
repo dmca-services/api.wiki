@@ -1,7 +1,7 @@
 # Creates a new affiliate / child account and returns the new child account id
 
 ## Syntax
-public string CreateACAccount(string Username, string Password, string FirstName, string LastName, string ClientEmail, string CompanyName, string AffiliateToken)
+string CreateACAccount(string Username, string Password, string FirstName, string LastName, string ClientEmail, string CompanyName, string AffiliateToken)
 
 ## Parameters
 * Username type: string
