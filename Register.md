@@ -8,6 +8,7 @@ string Register(string FirstName, string LastName, string Email, string CompanyN
 * LastName type: string
 * Email type: string
 * CompanyName type: string
+* mpi (optional param for main product interest ) 
 
 ## Remarks
 * Requires JSON formatted Request Body
